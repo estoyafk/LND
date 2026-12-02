@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentación Técnica</title>
+</head>
+<body>
+    <!-- Cabecera -->
+    <header id="inicio">
+        <h1>Portal de Documentación Técnica</h1>
+        <p>Guías rápidas, comandos de consola y apuntes de referencia sobre Sistemas Operativos, Redes y Bases de Datos.</p>
+    </header>
+    <!-- Menú de navegación -->
+    <nav>
+        <ul>
+            <li><a href="#sistemas">Sistemas Operativos</a></li>
+            <li><a href="#redes">Redes y Conectividad</a></li>
+            <li><a href="#basedatos">Bases de Datos</a></li>
+        </ul>
+    </nav>
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección 1 -->
+        <section id="sistemas">
+            <h2>1. Sistemas Operativos</h2>
+            <article>
+                <h3>Comandos de diagnóstico en Windows</h3>
+                <p>Herramientas integradas en la consola de comandos para comprobar el estado del sistema operativo y reparar errores de archivos o disco.</p>
+                <ul>
+                    <li>Analiza y repara archivos protegidos del sistema dañados.</li>
+                    <li>Comprueba la integridad del sistema de archivos y sectores del disco duro.</li>
+                    <li>Abre el monitor de confiabilidad con el historial de fallos y eventos críticos.</li>
+                </ul>
+            </article>
+            <article>
+                <h3>Comandos básicos en terminal Linux</h3>
+                <p>Instrucciones esenciales para navegar por el sistema de archivos, gestionar permisos y revisar la configuración de red desde consola.</p>
+                <ul>
+                    <li> Lista todos los archivos y carpetas, incluidos los ocultos, mostrando sus permisos.</li>
+                    <li> Cambia los permisos de lectura, escritura y ejecución de un fichero o script.</li>
+                    <li> Muestra las interfaces de red activas y sus direcciones IP asignadas.</li>
+                </ul>
+            </article>
+        </section>
+        <!-- Sección 2 -->
+        <section id="redes">
+            <h2>2. Redes y Conectividad</h2>
+            <article>
+                <h3>Configuración de una red segmentada con VLAN</h3>
+                <p>Pasos estándar para dividir una red local por departamentos en un switch gestionable y mejorar el rendimiento del tráfico.</p>
+                <ol>
+                    <li>Crear las VLAN necesarias en el switch asignando un número identificador y un nombre.</li>
+                    <li>Configurar los puertos de acceso (access) asociados a cada VLAN correspondiente.</li>
+                    <li>Configurar los enlaces troncales (trunk) entre switches y hacia el router.</li>
+                    <li>Verificar la conectividad entre equipos de la misma red mediante el comando ping.</li>
+                </ol>
+            </article>
+            <article>
+                <h3>Modos de red en máquinas virtuales (VirtualBox)</h3>
+                <p>Diferencias principales entre los dos modos más utilizados al montar laboratorios de red virtualizados.</p>
+                <ul>
+                    <li>La máquina virtual tiene salida a Internet usando la IP del equipo anfitrión, pero permanece aislada de la red local.</li>
+                    <li>La máquina virtual se conecta directamente a la red física y recibe su propia IP del router o servidor DHCP.</li>
+                </ul>
+            </article>
+        </section>
+        <!-- Sección 3 -->
+        <section id="basedatos">
+            <h2>3. Bases de Datos Relacionales</h2>
+            <article>
+                <h3>Fases del diseño de una base de datos</h3>
+                <p>Proceso ordenado para transformar los requisitos de un problema real en tablas estructuradas sin redundancia de datos.</p>
+                <ol>
+                    <li>Elaboración del diagrama Entidad-Relación (E-R) con entidades, atributos y cardinalidades.</li>
+                    <li>Paso a tablas del modelo relacional identificando claves primarias (PK) y foráneas (FK).</li>
+                    <li>Aplicación de las formas normales (1FN, 2FN y 3FN) para evitar duplicidades e inconsistencias.</li>
+                    <li>Creación real de la base de datos y sus tablas en un SGBD como MySQL.</li>
+                </ol>
+            </article>
+            <article>
+                <h3>Tipos de sentencias en lenguaje SQL</h3>
+                <p>Clasificación básica de las instrucciones utilizadas para definir estructuras y manipular registros en bases de datos relacionales.</p>
+                <ul>
+                    <li>Comandos como CREATE, ALTER y DROP para crear o modificar tablas.</li>
+                    <li>Comandos como SELECT, INSERT, UPDATE y DELETE para consultar y gestionar registros.</li>
+                </ul>
+            </article>
+        </section>
+    </main>
+    <!-- Pie de página -->
+    <footer>
+        <p>Portal de Documentación Técnica ·  1.º ASIR</p>
+        <p><a href="#inicio">Volver arriba</a></p>
+    </footer>
+</body>
+</html>

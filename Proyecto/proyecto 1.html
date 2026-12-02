@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto 1 - Portal Rocket League</title>
+</head>
+<body>
+
+    <header id="inicio">
+        <h1>Guia basica rocket league</h1>
+        <p>Guía básica sobre modos de juego, tipos de hitbox y formulario de inscripción para torneos.</p>
+    </header>
+
+    <nav aria-label="Menú principal">
+        <ul>
+            <li><a href="#mecanicas">Modos y mecánicas</a></li>
+            <li><a href="#coches">Tabla de coches</a></li>
+            <li><a href="#torneo">Inscripción torneo</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="mecanicas">
+            <h2>1. Modos de juego y mecánicas</h2>
+
+            <article>
+                <h3>Modos competitivos principales</h3>
+                <p>Rocket League combina conducción arcade y fútbol en partidos rápidos de 5 minutos donde gana el equipo con más goles.</p>
+                <img src="img/Logo.jpg" alt="Logo de Rocket League" width=250>
+                <p>Los modos competitivos más jugados son:</p>
+                <ul>
+                    <li>1v1 (Duelo): enfrentamiento individual donde cada error defensivo cuesta un gol.</li>
+                    <li>2v2 (Dobles): el modo más jugado en competitivo, basado en rotaciones y pases rápidos.</li>
+                    <li>3v3 (Estándar): modo oficial de esports con mayor velocidad y juego aéreo en equipo.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Pasos básicos para mejorar en partido</h3>
+                <p>Aspectos fundamentales que conviene entrenar desde los primeros rangos para subir de división.</p>
+                <ol>
+                    <li>Aprender a gestionar el turbo (boost) sin quedarse vacío en defensa.</li>
+                    <li>Dominar los disparos potentes (power shots) justo después del bote del balón.</li>
+                    <li>Respetar las rotaciones con tus compañeros para no dejar la portería libre.</li>
+                </ol>
+            </article>
+        </section>
+
+        <section id="coches">
+            <h2>2. Comparativa de coches y Hitbox</h2>
+            <p>Aunque todos los coches tienen la misma velocidad máxima, cambian según su caja de impacto (hitbox).</p>
+            <img src="img/Octane.jpg" alt="Coche Octane en Rocket League" width=250>
+            <img src="img/Fennec.jpg" alt="Coche Fennec en Rocket League" width=250>
+            <img src="img/Dominus.jpg" alt="Coche Dominus en Rocket League" width="250">
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Coche</th>
+                        <th>Tipo de Hitbox</th>
+                        <th>Punto fuerte</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Octane</td>
+                        <td>Octane</td>
+                        <td>Muy equilibrado para regates, 50/50 y tiros</td>
+                    </tr>
+                    <tr>
+                        <td>Fennec</td>
+                        <td>Octane</td>
+                        <td>Ajuste visual muy preciso con la caja de impacto</td>
+                    </tr>
+                    <tr>
+                        <td>Dominus</td>
+                        <td>Dominus</td>
+                        <td>Carrocería larga y plana ideal para remates aéreos</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="torneo">
+            <h2>3. Inscripción a torneo 2v2 / 3v3</h2>
+            <p>Rellena los datos de tu equipo para participar en el próximo torneo amistoso.</p>
+
+            <form>
+                <p>
+                    <label for="nick">Nick de Epic / Plataforma:</label><br>
+                    <input type="text" id="nick" name="nick" required aria-required="true" placeholder="Ej. RocketPlayer123 / PS4">
+                </p>
+
+                <p>
+                    <label for="coche">Coche principal:</label><br>
+                    <select id="coche" name="coche">
+                        <option value="octane">Octane</option>
+                        <option value="fennec">Fennec</option>
+                        <option value="dominus">Dominus</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="equipo">Nombre del equipo y rango actual:</label><br>
+                    <textarea id="equipo" name="equipo" rows="3" cols="35" required aria-required="true" placeholder="Ej. Equipo Los maleantes/Grand Champion 1"></textarea>
+                </p>
+
+                <button type="submit">Apuntar equipo</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p><a href="#inicio">Volver arriba</a></p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accesibilidad Web</title>
+</head>
+<body>
+<!-- Cabecera y menú de navegación -->
+    <header>
+        <h1>Guía de Accesibilidad Web en ASIR</h1>
+        <p>Ejemplo de estructura HTML accesible aplicando etiquetas semánticas y atributos básicos.</p>
+    </header>
+
+    <nav aria-label="Menú principal">
+        <ul>
+            <li><a href="#normas">Buenas prácticas</a></li>
+            <li><a href="#contacto">Consulta técnica</a></li>
+        </ul>
+    </nav>
+<!-- Contenido principal con secciones y formulario accesible -->
+    <main>
+        <section id="normas">
+            <h2>1. Buenas prácticas básicas</h2>
+            <p>Para que cualquier usuario o lector de pantalla entienda la página, aplicamos estas reglas:</p>
+            <ul>
+                <li>Definir el idioma del documento con el atributo lang.</li>
+                <li>Mantener el orden lógico de los encabezados h1 y h2.</li>
+                <li>Vincular cada campo de formulario con su etiqueta label.</li>
+                <li>Usar atributos de accesibilidad como aria-required para indicar campos obligatorios.</li>
+                <li>Evitar el uso de tablas para maquetación, reservándolas solo para datos tabulares.</li>
+                <li>Proporcionar texto alternativo para imágenes con el atributo alt.</li>
+            </ul>
+        </section>
+    <!-- Sección de contacto con formulario accesible -->
+        <section id="contacto">
+            <h2>2. Formulario accesible de consulta</h2>
+            <form>
+                <p>
+                    <label for="nombre">Nombre:</label><br>
+                    <input type="text" id="nombre" name="nombre" required aria-required="true" placeholder="Ej. Juan Pérez"><br>
+                </p>
+                <p>
+                    <label for="correo">Correo electrónico:</label><br>
+                    <input type="email" id="correo" name="correo" required aria-required="true" placeholder="example@gmail.com">    
+                </p>
+
+                <p>
+                    <label for="duda">Consulta sobre ASIR:</label><br>
+                    <textarea id="duda" name="duda" rows="3" cols="35" required aria-required="true"></textarea>
+                </p>
+
+                <button type="submit">Enviar consulta</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
